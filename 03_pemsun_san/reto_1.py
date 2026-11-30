@@ -12,5 +12,5 @@ if numero < 0:
     print("Negativo")
 elif numero > 0:
     print("Positivo")
-elif numero == 0:
+else:
     print("Cero")
