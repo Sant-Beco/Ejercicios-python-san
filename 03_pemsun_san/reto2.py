@@ -9,10 +9,9 @@ numero = int(input("Ingrese un numero: "))
 
 modulo = numero % 2 
 
-if numero == 0:
-    print("par")
+if modulo == 0:
+    print("Par")
 else:
-    print("inpar")
+    print("Impar")
 
 
-# falta agregar la logica necesaria para que el numero sea dividido hasta que de 0 o residuo no me cuerdo bien como funciona %
