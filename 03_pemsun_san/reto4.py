@@ -18,3 +18,16 @@ Envía esas dos respuestas junto con tu código y la salida de las tres pruebas.
 Resuelvo n 15 a mano 
 
 """
+
+"""Pseudo codigo
+
+
+input entero
+
+calculos
+
+for i in numero:
+    multiplo_3 = numero /3 """
+
+numero = int(input("Ingrese un numero entero: "))
+
