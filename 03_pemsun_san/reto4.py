@@ -22,6 +22,16 @@ Resuelvo n 15 a mano
 """Pseudo codigo
 
 
+primero necesito los datos en este caso un numero entero
+
+n = 15
+
+for i in numero:
+    calculo = numero / 3
+    numero ++
+    calculo = numero / 5
+    
+
 input entero
 
 calculos
