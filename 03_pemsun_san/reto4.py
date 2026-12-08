@@ -28,6 +28,7 @@ n = 15
 
 for i in numero:
     calculo = numero / 3
+    
     numero ++
     calculo = numero / 5
     
