@@ -32,7 +32,6 @@ for i in numero:
     numero ++
     calculo = numero / 5
     
-
 input entero
 
 calculos
@@ -41,4 +40,5 @@ for i in numero:
     multiplo_3 = numero /3 """
 
 numero = int(input("Ingrese un numero entero: "))
+
 
