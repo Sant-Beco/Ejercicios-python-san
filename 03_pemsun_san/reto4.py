@@ -24,21 +24,20 @@ Resuelvo n 15 a mano
 
 primero necesito los datos en este caso un numero entero
 
-n = 15
 
-for i in numero:
-    calculo = numero / 3
-    
-    numero ++
-    calculo = numero / 5
     
 input entero
 
-calculos
+calculos """
 
-for i in numero:
-    multiplo_3 = numero /3 """
+contador = 0
 
 numero = int(input("Ingrese un numero entero: "))
 
+for i in numero:
+    calculo = numero / 3
+    if numero % 3 == 0:
+        numero = contador + 1 
 
+
+    calculo = numero / 5
