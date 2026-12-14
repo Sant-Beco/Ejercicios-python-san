@@ -34,8 +34,15 @@ contador = 0
 
 numero = int(input("Ingrese un numero entero: "))
 
-for i in range(numero):
-    if numero % 3 == 0:
+
+for i in range(1, numero + 1):
+
+    if i % 3 == 0 and i % 5 != 0:
         contador = contador + 1 
-        print(f"{contador} son multiplos de 3")
+
+
+print(f"Total: {contador}")
+
+
+
  
