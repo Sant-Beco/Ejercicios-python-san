@@ -34,10 +34,8 @@ contador = 0
 
 numero = int(input("Ingrese un numero entero: "))
 
-for i in numero:
-    calculo = numero / 3
+for i in range(numero):
     if numero % 3 == 0:
-        numero = contador + 1 
-
-
-    calculo = numero / 5
+        contador = contador + 1 
+        print(f"{contador} son multiplos de 3")
+ 
