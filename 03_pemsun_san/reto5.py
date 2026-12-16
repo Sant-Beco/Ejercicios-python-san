@@ -15,3 +15,6 @@ abc1234	Inválida
 abcdefgh	Inválida
 abc 12345	Inválida
 Antes de escribir código, responde: ¿cómo comprobarías cada condición por separado? No necesitas código exacto, solo la idea. Pista: investiga len(), el operador in y el método isdigit()."""
+
+
+clave = str(input("Ingrese una contraseña: "))
