@@ -25,3 +25,4 @@ if len(clave) >= 8:
             print("Válida")     
 else:
     print("Inválida")             
+    
