@@ -19,6 +19,10 @@ Antes de escribir código, responde: ¿cómo comprobarías cada condición por s
 
 clave = str(input("Ingrese una contraseña: "))
 
+hay_n = False
+
+for
+
 if len(clave) >= 8:
     if "1" in clave:
         if clave.isdigit:
