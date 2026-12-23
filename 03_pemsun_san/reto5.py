@@ -17,16 +17,26 @@ abc 12345	Inválida
 Antes de escribir código, responde: ¿cómo comprobarías cada condición por separado? No necesitas código exacto, solo la idea. Pista: investiga len(), el operador in y el método isdigit()."""
 
 
-clave = str(input("Ingrese una contraseña: "))
+"""clave = str(input("Ingrese una contraseña: "))
 
-hay_n = False
+hay_1= False
 
-for
+for letra in clave:
+    if letra == "1":
+        hay_1 = True
+        if len(clave) >= 8:
+                if clave.isdigit:
+                    print("Válida")     
+        else:
+            print("Inválida")  """
 
-if len(clave) >= 8:
-    if "1" in clave:
-        if clave.isdigit:
-            print("Válida")     
-else:
-    print("Inválida")             
-    
+
+clave = input("Ingrese una contraseña: ")
+
+hay_digito = False
+
+for letra in clave:
+    if len(clave) >= 8:
+        hay_digito = True
+
+print(hay_digito)
